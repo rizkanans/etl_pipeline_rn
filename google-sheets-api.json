@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "sapient-reducer-460006-k0",
+  "private_key_id": "99bab85eb84883409cf3037ea669bad4559fbdb7",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCJH0cPc9qpBLzC\nubVLAJlCY1+7eEFik7CCsefhsTtFYfPzkKvhlbAYtypna5O9+EWjOhDzKsloy/Ix\nthdyakwXAViZm3zNdR6UGg4eZMLEp1Kr/pequTM81sb43SmoSUBlslVAp2ANV9x7\nhD7cupevWqJTV+0fw3D2WC9gJgt4oeVVje1RaOHRMQicfwO0Om9irDGPYWvRLMca\nsc24KHQWk8k1Qed+g3UXtMS0UBuBzJjok20VMcz4brc6kNt8Xxsx9tCo4/myVySX\ntOkJNMlxvN8YsHEsqU85NKufB3be2U3HdaILiisvuYX/Dht3iX8eXZpj3SrdmTnW\n0L4E3WpzAgMBAAECggEAFe/xPu7NMzraS270KvvSs8p734gK3I9TRGgw+FcR6/To\nAfYJwZfglJECkYl7mVS102TanwSf31+4L4LPIn4QuUzSVL+Jn8HWiAwuaRIRZO5+\nAp1DEiGkqbLqIe4ZbYkhP9k1hsKgUnzVfdSiTU70Ldjasmm/5Skv59bOPDF/UVJI\nEArCQAurYAMTR9kA/5ieDVM7sSLJRvbY6KsOrLSZrinhHmHmfs/dIN7z0iDgUQNT\npYOd1ZI4hZImmf8iF2nMythMy6a4N8Ljn9SKJKTz9A0xKOxRSMVOG1kZOkGlXY5f\n77eLByV5iNok9WkI+a9bfbub0ZJkuh87huFlzlWvcQKBgQC8KfeAxOv9ASrq7HI9\nEfzKy651GYFxkJVgnms8lh2jAYSie3CSzVyNv8xUKauaGaS3SpVdpWOQ3FAZj2XI\nyGu05L2Moxfg0DFdE3hipmpmpH5tKItb1ujMtO3GLFQk6QKhkEsOtm+t8h5volFC\nNnUeaphECL31BL83mEXt1dxCwwKBgQC6jpAndKW7W4kKcg3i9EGQ9egEfMf6gKgS\nUoZVbtdAoSRH2zkCV9Y4xAiBcZpfxaukxIbpsFHvAi1eAgPczpuZEld7PsSf/bLb\n7FOwPjZ1ODdKPyb4dOFn0WHmFh8OzXkCGfPq+2b8IcRWz8VS6So52H6WBE8WWpWH\no7qdmYhekQKBgEjJFxN5mSuyMu7S7dHPznCH34Euj5LlcdMBFMxH6UjvwmWzyDUR\nOVcftSNtRxMCDmRUdnjWDDCx+E4a2S2U0Y0U2nm3cPomrqGpcWz/oLL5uGnzQA0T\nkdP1vPBmn1nzxG/IyC/1xDeOK9XU/QfW1vEgHKxckVZhMrKHta0th9lPAoGAD4Ff\n29enGq5d8n9ORim09V5q3UydtmVREszHG3yt6VI7WLmQwHAafvdUGaYehY1BWd13\ntR6RgML2kFSsi4KkjhFnMfgikYWdgwfeYMya7B0zAznCfG4CegV+FIiMJkfPoewU\nSNiCU7xevDRimySD/PDQfJl5FUuMGAz0qrqjCfECgYEAgXqVp3tPBDh/2MUvziE1\n/bn2PAtzpmofwYfu2mb5jDtac8Qui9Tg3imsH5dlTlXupVYg9QpJKlMcn1IeTSs1\njpe/SczxugE8CZgrhssmM7BVJiEXQUt2ZnG8oZhDl6vSJHEQsv37kTK0/awB1VLO\nfySUoyJM7Nf34IYTImfKVkg=\n-----END PRIVATE KEY-----\n",
+  "client_email": "googlesheets-database@sapient-reducer-460006-k0.iam.gserviceaccount.com",
+  "client_id": "112907742214519491642",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/googlesheets-database%40sapient-reducer-460006-k0.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
